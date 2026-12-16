@@ -63,7 +63,7 @@ def scene_intro(j):
     d.rounded_rectangle([80, 520, 520, 600], radius=40, fill=GOLD)
     d.text((110, 530), j.get('date', ''), font=F(44), fill=(30, 20, 60))
     block(d, 680, j.get('title', '3 things moving markets today'), F(104), WHITE, gap=1.15)
-    d.text((80, 1500), 'Watch till the end ↓', font=F(44, False), fill=(230, 230, 255))
+    d.text((80, 1500), 'Watch till the end', font=F(44, False), fill=(230, 230, 255))
     return im
 
 def scene_item(n, it):
