@@ -6,7 +6,7 @@
 <title>Krito Edga News – live charts, signals and market tools</title>
 <meta id="meta-desc" name="description" content="Five 24/7 live charts with our own TradingView indicators, free market tools (session clocks, economic calendar, heatmaps) and honest signal tracking. Education only, not financial advice.">
 <link rel="icon" href="assets/logo.png">
-<script src="i18n.js"></script>
+<script src="i18n.js?v=20270102b"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -274,7 +274,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 {
 const L=window.I18N,LANGS=Object.keys(L);
 function pick(){let q=new URLSearchParams(location.search).get("lang");if(q&&L[q])return q;try{const v=localStorage.getItem("ken-lang");if(v&&L[v])return v}catch(e){}for(const n of (navigator.languages||[navigator.language||"en"])){const c=(n||"").slice(0,2).toLowerCase();if(L[c])return c}return "en"}
-let lang=pick();const T=k=>(L[lang]&&L[lang][k]!=null?L[lang][k]:L.en[k]);
+let lang=pick();const T=k=>(L[lang]&&L[lang][k]!=null?L[lang][k]:(L.en[k]!=null?L.en[k]:""));
 const M=[
  {k:"GOLD",sym:"OANDA:XAUUSD",iv:"15",tf:"15m",ind:"1 Sniper XAU 15m",kind:"sniper",metal:true},
  {k:"SILVER",sym:"OANDA:XAGUSD",iv:"60",tf:"1h",ind:"2 Sniper XAG 1h",kind:"sniper",metal:true},
