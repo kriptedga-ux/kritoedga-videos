@@ -65,6 +65,12 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--bg2)}
 .facts b{display:block;font:700 26px "Inter Tight",sans-serif;color:var(--ink)}
 .player{aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
 .player iframe{width:100%;height:100%;border:0}
+.livecard{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-decoration:none;color:var(--ink);background:radial-gradient(circle at 50% 40%,#2a1f05,#000 70%);text-align:center;padding:20px}
+.livecard img{width:84px;height:84px;border-radius:18px}
+.livecard .dot{color:var(--red);font-weight:700;letter-spacing:.08em;font-size:14px}
+.livecard b{font:700 clamp(18px,2.4vw,26px) "Inter Tight",sans-serif}
+.livecard .play{background:var(--gold);color:#111;font-weight:600;border-radius:10px;padding:12px 18px}
+.livecard:hover .play,.livecard:focus-visible .play{filter:brightness(1.1)}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
 </style>
 <section class="hero" id="top"><div class="wrap">
@@ -81,7 +87,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--bg2)}
       <div><b>1%</b>risk per trade</div>
     </div>
   </div>
-  <div class="player"><iframe src="https://www.youtube.com/embed/videoseries?list=UUrW_APRnkQp-d9dmLVD0oMg&mute=1" title="Krito Edga News live stream" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+  <a class="player livecard" href="https://www.youtube.com/channel/UCrW_APRnkQp-d9dmLVD0oMg/streams"><img src="assets/logo.png" alt=""><span class="dot">● LIVE NOW</span><b>Gold · Silver · Bitcoin · Solana · Ethereum</b><span class="play">▶ Watch the live charts on YouTube</span></a>
 </div></section>
 
 <style>
