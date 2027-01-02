@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krito Edga News – live charts, signals and market tools</title>
+<meta name="description" content="Five 24/7 live charts with our own TradingView indicators, free market tools (session clocks, economic calendar, heatmaps) and honest signal tracking. Education only, not financial advice.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f17;--bg2:#111826;--line:#1f2a3c;--ink:#e9edf3;--mut:#9aa6b8;--gold:#e8b13a;--green:#2fd08a;--red:#ff5c5c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(26px,4vw,38px)}
+a{color:var(--gold)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.lead{color:var(--mut);max-width:68ch;margin:0 0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--bg2)}
+.btn.main{background:var(--gold);color:#111;border-color:var(--gold)}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.tv{height:100%;min-height:420px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(11,15,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px "Inter Tight",sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand img{width:34px;height:34px;border-radius:8px}
+.brand b{color:var(--gold)}
+nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto}
+nav a{color:var(--mut);text-decoration:none;padding:10px 12px;border-radius:8px;white-space:nowrap;font-size:15px}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--bg2)}
+@media(max-width:760px){nav .opt{display:none}}
+</style>
+<header><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="">KRITO EDGA <b>NEWS</b></a>
+  <nav>
+    <a href="#live">Live charts</a>
+    <a href="#sessions">Sessions</a>
+    <a href="#tools" class="opt">Market tools</a>
+    <a href="#signals">Signals</a>
+    <a href="#learn" class="opt">Learn</a>
+    <a href="https://t.me/kritoedganews">Telegram</a>
+  </nav>
+</div></header>
+
+<div id="ticker" class="tv-slot" data-w="ticker-tape" style="min-height:46px;border-bottom:1px solid var(--line)"></div>
+
+<style>
+.hero{padding:48px 0 40px;border:0}
+.hero .wrap{display:grid;gap:32px;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,54px)}
+.hero h1 span{color:var(--gold)}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.facts{display:flex;flex-wrap:wrap;gap:22px;margin-top:26px}
+.facts div{font-size:14px;color:var(--mut)}
+.facts b{display:block;font:700 26px "Inter Tight",sans-serif;color:var(--ink)}
+.player{aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+.player iframe{width:100%;height:100%;border:0}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Live markets, <span>our own indicators</span>, every result in the open.</h1>
+    <p class="lead">Five charts stream around the clock on YouTube, each with an indicator we built and tested ourselves. Every signal goes to our Telegram group with entry, stop loss and targets – wins and losses alike.</p>
+    <div class="btns">
+      <a class="btn main" href="https://t.me/kritoedganews">Join the Telegram group</a>
+      <a class="btn" href="https://www.youtube.com/channel/UCrW_APRnkQp-d9dmLVD0oMg/streams">Watch on YouTube</a>
+    </div>
+    <div class="facts">
+      <div><b>5</b>live charts</div>
+      <div><b>24/7</b>crypto streams</div>
+      <div><b>1%</b>risk per trade</div>
+    </div>
+  </div>
+  <div class="player"><iframe src="https://www.youtube.com/embed/live_stream?channel=UCrW_APRnkQp-d9dmLVD0oMg&mute=1" title="Krito Edga News live stream" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--mut);font:600 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--gold);color:#111;border-color:var(--gold)}
+.tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.live{display:grid;gap:16px;grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.chart{height:560px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.info h3{font-size:26px}
+.info .tf{display:inline-block;font-size:13px;color:var(--gold);border:1px solid var(--gold);border-radius:6px;padding:1px 8px;margin-bottom:10px}
+.info p{color:var(--mut)}
+.info .note{font-size:13px}
+@media(max-width:900px){.live{grid-template-columns:1fr}.chart{height:440px}}
+</style>
+<section id="live"><div class="wrap">
+  <h2>Five live charts</h2>
+  <p class="lead">Pick a market to see its live chart. On YouTube the same chart runs with our indicator, the open trade and the results panel. Gold and silver stream while their market is open (Monday 00:00 – Friday 23:00, Riga time); Bitcoin, Solana and Ethereum stream every day.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="live">
+    <div class="chart" id="chart"></div>
+    <div class="card info" id="info"></div>
+  </div>
+</div></section>
+
+<style>
+.clocks{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.clock .city{font:700 20px "Inter Tight",sans-serif}
+.clock .time{font:700 34px "Inter Tight",sans-serif;margin:4px 0}
+.clock .st{font-size:14px;font-weight:600}
+.clock .st.on{color:var(--green)}.clock .st.off{color:var(--mut)}
+.clock .cd{font-size:13px;color:var(--mut)}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--green)}
+.metal{margin-top:16px;font-size:15px;color:var(--mut)}
+.metal b{color:var(--ink)}
+</style>
+<section id="sessions"><div class="wrap">
+  <h2>Market sessions now</h2>
+  <p class="lead">Forex and gold move most when big sessions are open, especially when London and New York overlap. Times update live in your own time zone.</p>
+  <div class="clocks" id="clocks"></div>
+  <p class="metal" id="metal"></p>
+</div></section>
+
+<style>
+.tools{display:grid;gap:16px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.tools .card{padding:14px}
+.tools h3{font-size:20px;margin:4px 6px 10px}
+.tools .wide{grid-column:1/-1}
+@media(max-width:900px){.tools{grid-template-columns:1fr}}
+</style>
+<section id="tools"><div class="wrap">
+  <h2>Free market tools</h2>
+  <p class="lead">What moves today, where money flows and which news can shake the market – all live, powered by TradingView.</p>
+  <div class="tools">
+    <div class="card wide"><h3>Economic calendar</h3><div class="tv-slot" data-w="events" style="height:520px"></div></div>
+    <div class="card"><h3>Crypto heatmap</h3><div class="tv-slot" data-w="crypto-coins-heatmap" style="height:480px"></div></div>
+    <div class="card"><h3>Forex strength</h3><div class="tv-slot" data-w="forex-heat-map" style="height:480px"></div></div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));counter-reset:s}
+.steps .card h3{font-size:19px}
+.steps .card p{color:var(--mut);margin:0}
+.rules{margin-top:20px}
+.rules li{margin:6px 0;color:var(--mut)}
+.rules b{color:var(--ink)}
+.cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+</style>
+<section id="signals"><div class="wrap">
+  <h2>How our signals work</h2>
+  <p class="lead">We don't guess and we don't hide losses. Signals come only from our own indicators, by fixed rules, and every outcome is published.</p>
+  <div class="steps">
+    <div class="card"><h3>Signal</h3><p>When an indicator opens a trade on a closed candle, the signal goes to Telegram with entry, stop loss and take-profit targets.</p></div>
+    <div class="card"><h3>Follow-up</h3><p>Replies under the signal show when a target is hit, the stop moves to entry or the trade closes.</p></div>
+    <div class="card"><h3>Result in %</h3><p>Each result is shown as % of the account with a fixed 1% risk per trade, costs included.</p></div>
+    <div class="card"><h3>Weekly report</h3><p>Every Friday: all signals of the week per market, win rate and total – losing weeks too.</p></div>
+  </div>
+  <ul class="rules">
+    <li><b>Markets:</b> gold and Bitcoin, Solana, Ethereum on 15-minute charts, silver on the 1-hour chart.</li>
+    <li><b>Trades last</b> from hours to days; after a set profit the stop moves to entry.</li>
+    <li><b>We keep growing:</b> indicators are refined over time and new markets are added only after testing.</li>
+  </ul>
+  <div class="cta"><a class="btn main" href="https://t.me/kritoedganews">Get the signals on Telegram</a><span style="color:var(--mut);font-size:14px">Free. Not financial advice.</span></div>
+</div></section>
+
+<style>
+.learn{display:grid;gap:16px;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
+.guide{display:grid;gap:16px;grid-template-columns:140px minmax(0,1fr);align-items:center}
+.guide img{width:140px;border-radius:10px}
+.guide .price{font:700 22px "Inter Tight",sans-serif;color:var(--gold)}
+.lessons{display:grid;gap:12px}
+.lessons details{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.lessons summary{cursor:pointer;font-weight:600;min-height:28px}
+.lessons p{color:var(--mut);margin:10px 0 0}
+@media(max-width:900px){.learn{grid-template-columns:1fr}}
+@media(max-width:420px){.guide{grid-template-columns:1fr}}
+</style>
+<section id="learn"><div class="wrap">
+  <h2>Learn the basics</h2>
+  <p class="lead">Short answers to what beginners ask most, and a guide to start safely.</p>
+  <div class="learn">
+    <div class="card guide">
+      <img src="gumroad/cover.png" alt="Crypto Safety guide cover">
+      <div>
+        <h3>Crypto Safety &amp; Getting Started</h3>
+        <p style="color:var(--mut);margin:0 0 10px">A beginner's guide: wallets, seed phrase, scams to avoid and first steps on an exchange.</p>
+        <div class="price">€7</div>
+        <a class="btn" style="margin-top:10px" href="https://kripted8.gumroad.com/l/crypto-safety-guide">Get the guide</a>
+      </div>
+    </div>
+    <div class="lessons">
+      <details open><summary>What is a stop loss and why always use one?</summary><p>A stop loss is the price where a losing trade closes by itself. It caps the loss in advance, so one bad trade can't wipe out many good ones.</p></details>
+      <details><summary>Why risk only 1% per trade?</summary><p>With 1% risk, ten losses in a row cost about 10% of the account, not all of it. Small, fixed risk keeps you in the game long enough for an edge to show.</p></details>
+      <details><summary>What are TP1–TP5?</summary><p>Take-profit targets at growing distances from entry. Part of the trade can close at a target while the rest keeps running, with the stop following behind the price.</p></details>
+      <details><summary>Why do sessions matter?</summary><p>Prices move most when big financial centres are open. The London–New York overlap is usually the busiest time for gold and major currencies.</p></details>
+      <details><summary>Why trade several markets?</summary><p>Metals and crypto move for different reasons. When one market is quiet, another is often trending – diversification lowers risk but does not remove it.</p></details>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.partners{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.partners .card h3{font-size:19px}
+.partners .card p{color:var(--mut);font-size:14px;margin:0 0 12px}
+.warn{font-size:13px;color:var(--mut);margin-top:14px}
+</style>
+<section id="partners"><div class="wrap">
+  <h2>Tools we use</h2>
+  <p class="lead">Partner links (#ad): if you sign up through them we may earn a commission, at no extra cost to you.</p>
+  <div class="partners">
+    <div class="card"><h3>Bybit EU</h3><p>Crypto exchange for Europe. Code PON4MBB.</p><a class="btn" href="https://www.bybit.eu/invite?ref=PON4MBB">Open Bybit EU</a></div>
+    <div class="card"><h3>Bybit Global</h3><p>Crypto + MT5 CFDs. CFDs are leveraged and high risk; not available in EEA/UK/US. Code RP0OQW.</p><a class="btn" href="https://www.bybit.com/invite?ref=RP0OQW">Open Bybit Global</a></div>
+    <div class="card"><h3>Tangem wallet</h3><p>Card-style cold wallet for keeping crypto yourself.</p><a class="btn" href="https://tangem.com/invite/B33M5T">Open Tangem</a></div>
+    <div class="card"><h3>TradingView</h3><p>The charting platform our indicators run on.</p><a class="btn" href="https://www.tradingview.com/pricing/?aff_id=1175388">Open TradingView</a></div>
+  </div>
+  <p class="warn">#ad · Crypto is volatile. Only invest what you can afford to lose.</p>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between}
+footer a{color:var(--mut)}
+footer .links{display:flex;gap:18px;flex-wrap:wrap}
+</style>
+<footer><div class="wrap">
+  <div><b style="color:var(--ink)">Krito Edga News</b> · Education only. Not financial advice. Trading involves risk; past results do not guarantee future results. Charts and market data: TradingView.</div>
+  <div class="links">
+    <a href="https://t.me/kritoedganews">Telegram</a>
+    <a href="https://www.youtube.com/channel/UCrW_APRnkQp-d9dmLVD0oMg">YouTube</a>
+    <a href="https://kripted8.gumroad.com/l/crypto-safety-guide">Guide</a>
+  </div>
+</div></footer>
+
+<script>
+{
+const M=[
+ {k:"GOLD",name:"Gold",sym:"OANDA:XAUUSD",iv:"15",tf:"15m",ind:"1 Sniper XAU 15m",kind:"Sniper",metal:true},
+ {k:"SILVER",name:"Silver",sym:"OANDA:XAGUSD",iv:"60",tf:"1h",ind:"2 Sniper XAG 1h",kind:"Sniper",metal:true},
+ {k:"BTC",name:"Bitcoin",sym:"BYBIT:BTCUSDT.P",iv:"15",tf:"15m",ind:"3 Sniper BTC 15m",kind:"Sniper"},
+ {k:"SOL",name:"Solana",sym:"BYBIT:SOLUSDT.P",iv:"15",tf:"15m",ind:"4 Cloud Hunter SOL 15m",kind:"Cloud Hunter"},
+ {k:"ETH",name:"Ethereum",sym:"BYBIT:ETHUSDT.P",iv:"15",tf:"15m",ind:"5 Cloud Hunter ETH 15m",kind:"Cloud Hunter"}];
+const D={"Sniper":"A trend-following indicator: it looks for a moving-average crossover that agrees with the higher-timeframe trend. Signals are confirmed only on closed candles, with entry, stop loss and targets TP1–TP5.",
+"Cloud Hunter":"Built on the Ichimoku cloud: it takes signals when price and the Tenkan/Kijun lines break through the cloud. Signals are confirmed only on closed candles, with entry, stop loss and targets TP1–TP5."};
+const TV="https://s3.tradingview.com/external-embedding/embed-widget-";
+function widget(el,name,cfg){el.innerHTML='<div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div></div>';const s=document.createElement("script");s.src=TV+name+".js";s.async=true;s.text=JSON.stringify(cfg);el.firstChild.appendChild(s)}
+const CFG={
+ "ticker-tape":{symbols:[{proName:"OANDA:XAUUSD",title:"Gold"},{proName:"OANDA:XAGUSD",title:"Silver"},{proName:"BYBIT:BTCUSDT.P",title:"Bitcoin"},{proName:"BYBIT:ETHUSDT.P",title:"Ethereum"},{proName:"BYBIT:SOLUSDT.P",title:"Solana"},{proName:"FX:EURUSD",title:"EUR/USD"},{proName:"CAPITALCOM:DXY",title:"Dollar index"},{proName:"OANDA:SPX500USD",title:"S&P 500"}],showSymbolLogo:true,isTransparent:true,displayMode:"adaptive",colorTheme:"dark",locale:"en"},
+ "events":{colorTheme:"dark",isTransparent:true,width:"100%",height:"100%",locale:"en",importanceFilter:"0,1",countryFilter:"us,eu,gb,jp,cn,de"},
+ "crypto-coins-heatmap":{dataSource:"Crypto",blockSize:"market_cap_calc",blockColor:"change",locale:"en",colorTheme:"dark",hasTopBar:false,isDataSetEnabled:false,isZoomEnabled:true,hasSymbolTooltip:true,isMonoSize:false,width:"100%",height:"100%"},
+ "forex-heat-map":{width:"100%",height:"100%",currencies:["EUR","USD","JPY","GBP","CHF","AUD","CAD","NZD"],isTransparent:true,colorTheme:"dark",locale:"en"}};
+document.querySelectorAll(".tv-slot").forEach(el=>widget(el,el.dataset.w,CFG[el.dataset.w]));
+
+const tabs=document.getElementById("tabs"),chart=document.getElementById("chart"),info=document.getElementById("info");
+tabs.innerHTML=M.map((m,i)=>`<button role="tab" id="t-${m.k}" aria-selected="${i?"false":"true"}" data-i="${i}">${m.name}</button>`).join("");
+function show(i){const m=M[i];
+ tabs.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-selected",j==i));
+ widget(chart,"advanced-chart",{symbol:m.sym,interval:m.iv,timezone:"Europe/Riga",theme:"dark",style:"1",locale:"en",autosize:true,hide_side_toolbar:true,allow_symbol_change:false,save_image:false,withdateranges:true});
+ info.innerHTML=`<span class="tf">${m.tf} chart</span><h3>${m.name}</h3><p><b style="color:var(--ink)">${m.ind}</b> – our own indicator.</p><p>${D[m.kind]}</p>${m.metal?'<p class="note">Streams Monday 00:00 – Friday 23:00 (Riga time), while the market is open.</p>':'<p class="note">Streams every day, around the clock.</p>'}<a class="btn main" href="https://www.youtube.com/channel/UCrW_APRnkQp-d9dmLVD0oMg/streams">Watch the live stream</a><p class="note" style="margin-top:12px">Signals for ${m.name} go to our Telegram group first.</p>`;
+ try{localStorage.setItem("ken-tab",i)}catch(e){}}
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)});
+tabs.addEventListener("keydown",e=>{const c=[...tabs.children].findIndex(b=>b.getAttribute("aria-selected")=="true");if(e.key=="ArrowRight"||e.key=="ArrowLeft"){const n=(c+(e.key=="ArrowRight"?1:M.length-1))%M.length;show(n);tabs.children[n].focus()}});
+let start=0;try{start=+(localStorage.getItem("ken-tab")||0)%M.length}catch(e){}
+show(start);
+
+const S=[{city:"Sydney",tz:"Australia/Sydney",o:7,c:16},{city:"Tokyo",tz:"Asia/Tokyo",o:9,c:18},{city:"London",tz:"Europe/London",o:8,c:17},{city:"New York",tz:"America/New_York",o:8,c:17}];
+const clocks=document.getElementById("clocks"),metal=document.getElementById("metal");
+function parts(tz,d){const p=new Intl.DateTimeFormat("en-GB",{timeZone:tz,hour12:false,weekday:"short",hour:"2-digit",minute:"2-digit",second:"2-digit"}).formatToParts(d);const g=t=>p.find(x=>x.type==t).value;return{wd:g("weekday"),h:+g("hour")%24,m:+g("minute"),s:+g("second")}}
+const dur=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60);return h?`${h} h ${m} min`:`${m} min`};
+function tick(){const now=new Date(),local=now.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
+ clocks.innerHTML=S.map(x=>{const p=parts(x.tz,now),wk=!["Sat","Sun"].includes(p.wd),t=p.h*3600+p.m*60+p.s,o=x.o*3600,c=x.c*3600,open=wk&&t>=o&&t<c;
+  let cd;if(open)cd=`closes in ${dur(c-t)}`;else if(wk&&t<o)cd=`opens in ${dur(o-t)}`;else cd=p.wd=="Fri"||p.wd=="Sat"?"opens Monday":`opens in ${dur(86400-t+o)}`;
+  const pct=open?Math.round((t-o)/(c-o)*100):0;
+  return `<div class="card clock"><div class="city">${x.city}</div><div class="time">${String(p.h).padStart(2,"0")}:${String(p.m).padStart(2,"0")}</div><div class="st ${open?"on":"off"}">${open?"Open":"Closed"}</div><div class="cd">${cd}</div><div class="bar"><i style="width:${pct}%"></i></div></div>`}).join("");
+ const r=parts("Europe/Riga",now),rd=["Mon","Tue","Wed","Thu","Fri"].includes(r.wd),mo=rd&&!(r.wd=="Fri"&&r.h>=23);
+ metal.innerHTML=`Your time: <b>${local}</b> · Gold &amp; silver live streams: <b>${mo?"on":"off until Monday"}</b>`}
+tick();setInterval(tick,1000);
+}
+</script>
+</body>
+</html>
