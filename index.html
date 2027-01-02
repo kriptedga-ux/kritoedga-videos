@@ -49,6 +49,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--bg2)}
 <header><div class="wrap">
   <a class="brand" href="#top"><img src="assets/logo.png" alt="">KRITO EDGA <b>NEWS</b></a>
   <nav>
+    <a href="#news" data-i18n="nav_news">News</a>
     <a href="#live" data-i18n="nav_live">Live charts</a>
     <a href="#sessions" data-i18n="nav_sessions">Sessions</a>
     <a href="#tools" class="opt" data-i18n="nav_tools">Market tools</a>
@@ -95,6 +96,26 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--bg2)}
     </div>
   </div>
   <a class="player livecard" href="https://www.youtube.com/channel/UCrW_APRnkQp-d9dmLVD0oMg/streams"><img src="assets/logo.png" alt=""><span class="dot" data-i18n="live_now">● LIVE NOW</span><b data-i18n="live_markets">Gold · Silver · Bitcoin · Solana · Ethereum</b><span class="play" data-i18n="live_watch">▶ Watch the live charts on YouTube</span></a>
+</div></section>
+
+<style>
+.news{display:grid;gap:16px;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.news .card{padding:14px}
+.news h3{font-size:20px;margin:4px 6px 10px}
+.src{font-size:13px;color:var(--mut);margin:10px 6px 0}
+@media(max-width:900px){.news{grid-template-columns:1fr}}
+</style>
+<section id="news"><div class="wrap">
+  <h2 data-i18n="news_h2">News that moves the market</h2>
+  <p class="lead" data-i18n="news_lead">The latest headlines.</p>
+  <div class="news">
+    <div class="card">
+      <div class="tabs" role="tablist" id="ntabs"></div>
+      <div id="feed" style="height:560px"></div>
+      <p class="src" data-i18n="news_src">Headlines from TradingView news partners.</p>
+    </div>
+    <div class="card"><h3 data-i18n="t_cal">Economic calendar</h3><div class="tv-slot" data-w="events" style="height:620px"></div></div>
+  </div>
 </div></section>
 
 <style>
@@ -150,7 +171,6 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--bg2)}
   <h2 data-i18n="tools_h2">Free market tools</h2>
   <p class="lead" data-i18n="tools_lead">What moves today, where money flows and which news can shake the market – all live, powered by TradingView.</p>
   <div class="tools">
-    <div class="card wide"><h3 data-i18n="t_cal">Economic calendar</h3><div class="tv-slot" data-w="events" style="height:520px"></div></div>
     <div class="card"><h3 data-i18n="t_heat">Crypto heatmap</h3><div class="tv-slot" data-w="crypto-coins-heatmap" style="height:480px"></div></div>
     <div class="card"><h3 data-i18n="t_fx">Forex strength</h3><div class="tv-slot" data-w="forex-heat-map" style="height:480px"></div></div>
   </div>
@@ -269,6 +289,11 @@ function cfg(w){const loc=T("_tv");return ({
  "crypto-coins-heatmap":{dataSource:"Crypto",blockSize:"market_cap_calc",blockColor:"change",locale:loc,colorTheme:"dark",hasTopBar:false,isDataSetEnabled:false,isZoomEnabled:true,hasSymbolTooltip:true,isMonoSize:false,width:"100%",height:"100%"},
  "forex-heat-map":{width:"100%",height:"100%",currencies:["EUR","USD","JPY","GBP","CHF","AUD","CAD","NZD"],isTransparent:true,colorTheme:"dark",locale:loc}})[w]}
 
+const NF=[{k:"n_all",c:{feedMode:"all_symbols"}},{k:"n_crypto",c:{feedMode:"market",market:"crypto"}},{k:"n_fx",c:{feedMode:"market",market:"forex"}},{k:"n_gold",c:{feedMode:"symbol",symbol:"OANDA:XAUUSD"}}];
+const ntabs=document.getElementById("ntabs"),feed=document.getElementById("feed");let ncur=0;
+function news(i){ncur=i;ntabs.innerHTML=NF.map((f,j)=>`<button role="tab" aria-selected="${j==i}" data-i="${j}">${T(f.k)}</button>`).join("");
+ widget(feed,"timeline",Object.assign({isTransparent:true,displayMode:"regular",width:"100%",height:"100%",colorTheme:"dark",locale:T("_tv")},NF[i].c))}
+ntabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)news(+b.dataset.i)});
 const tabs=document.getElementById("tabs"),chart=document.getElementById("chart"),info=document.getElementById("info");
 let cur=0;try{cur=+(localStorage.getItem("ken-tab")||0)%M.length}catch(e){}
 function renderTabs(){tabs.innerHTML=M.map((m,i)=>`<button role="tab" aria-selected="${i==cur}" data-i="${i}">${T("m_"+m.k)}</button>`).join("")}
@@ -299,7 +324,7 @@ function apply(first){
  document.title=T("title");document.getElementById("meta-desc").setAttribute("content",T("meta"));
  document.querySelectorAll("[data-i18n]").forEach(el=>{el.innerHTML=T(el.dataset.i18n)});
  document.querySelectorAll(".tv-slot").forEach(el=>widget(el,el.dataset.w,cfg(el.dataset.w)));
- renderTabs();show(cur);tick();
+ renderTabs();show(cur);news(ncur);tick();
  try{localStorage.setItem("ken-lang",lang)}catch(e){}
  if(!first){const u=new URL(location.href);u.searchParams.set("lang",lang);history.replaceState(null,"",u)}}
 sel.addEventListener("change",()=>{lang=sel.value;apply(false)});
