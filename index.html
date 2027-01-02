@@ -6,7 +6,7 @@
 <title>Krito Edga News – live charts, signals and market tools</title>
 <meta id="meta-desc" name="description" content="Five 24/7 live charts with our own TradingView indicators, free market tools (session clocks, economic calendar, heatmaps) and honest signal tracking. Education only, not financial advice.">
 <link rel="icon" href="assets/logo.png">
-<script src="i18n.js?v=20270102b"></script>
+<script src="i18n.js?v=20270102c"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -289,7 +289,7 @@ function cfg(w){const loc=T("_tv");return ({
  "crypto-coins-heatmap":{dataSource:"Crypto",blockSize:"market_cap_calc",blockColor:"change",locale:loc,colorTheme:"dark",hasTopBar:false,isDataSetEnabled:false,isZoomEnabled:true,hasSymbolTooltip:true,isMonoSize:false,width:"100%",height:"100%"},
  "forex-heat-map":{width:"100%",height:"100%",currencies:["EUR","USD","JPY","GBP","CHF","AUD","CAD","NZD"],isTransparent:true,colorTheme:"dark",locale:loc}})[w]}
 
-const NF=[{k:"n_all",c:{feedMode:"all_symbols"}},{k:"n_crypto",c:{feedMode:"market",market:"crypto"}},{k:"n_fx",c:{feedMode:"market",market:"forex"}},{k:"n_gold",c:{feedMode:"symbol",symbol:"OANDA:XAUUSD"}}];
+const NF=[{k:"nw_all",c:{feedMode:"all_symbols"}},{k:"nw_crypto",c:{feedMode:"market",market:"crypto"}},{k:"nw_fx",c:{feedMode:"market",market:"forex"}},{k:"nw_gold",c:{feedMode:"symbol",symbol:"OANDA:XAUUSD"}}];
 const ntabs=document.getElementById("ntabs"),feed=document.getElementById("feed");let ncur=0;
 function news(i){ncur=i;ntabs.innerHTML=NF.map((f,j)=>`<button role="tab" aria-selected="${j==i}" data-i="${j}">${T(f.k)}</button>`).join("");
  widget(feed,"timeline",Object.assign({isTransparent:true,displayMode:"regular",width:"100%",height:"100%",colorTheme:"dark",locale:T("_tv")},NF[i].c))}

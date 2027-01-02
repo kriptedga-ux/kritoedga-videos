@@ -1,5 +1,5 @@
 window.I18N = {
-en:{nav_news:"News",news_h2:"News that moves the market",news_lead:"The latest headlines on crypto, forex and gold, updated live. Check the big events before you trade.",n_all:"Top stories",n_crypto:"Crypto",n_fx:"Forex",n_gold:"Gold",news_src:"Headlines from TradingView news partners. We don't write or edit them.",
+en:{nav_news:"News",news_h2:"News that moves the market",news_lead:"The latest headlines on crypto, forex and gold, updated live. Check the big events before you trade.",nw_all:"Top stories",nw_crypto:"Crypto",nw_fx:"Forex",nw_gold:"Gold",news_src:"Headlines from TradingView news partners. We don't write or edit them.",
 _name:"English",_tv:"en",
 title:"Krito Edga News – live charts, signals and market tools",
 meta:"Five 24/7 live charts with our own TradingView indicators, free market tools (session clocks, economic calendar, heatmaps) and honest signal tracking. Education only, not financial advice.",
@@ -45,7 +45,7 @@ c_open:"Open",c_closed:"Closed",c_closes:"closes in {t}",c_opens:"opens in {t}",
 your_time:"Your time",metals:"Gold & silver live streams",on:"on",off:"off until Monday",
 city_syd:"Sydney",city_tok:"Tokyo",city_lon:"London",city_ny:"New York"},
 
-lv:{nav_news:"Ziņas",news_h2:"Ziņas, kas ietekmē tirgu",news_lead:"Jaunākie virsraksti par kripto, forex un zeltu, atjaunoti tiešsaistē. Pirms tirgo, pārbaudi lielos notikumus.",n_all:"Galvenās ziņas",n_crypto:"Kripto",n_fx:"Forex",n_gold:"Zelts",news_src:"Virsraksti no TradingView ziņu partneriem. Mēs tos nerakstām un nerediģējam.",
+lv:{nav_news:"Ziņas",news_h2:"Ziņas, kas ietekmē tirgu",news_lead:"Jaunākie virsraksti par kripto, forex un zeltu, atjaunoti tiešsaistē. Pirms tirgo, pārbaudi lielos notikumus.",nw_all:"Galvenās ziņas",nw_crypto:"Kripto",nw_fx:"Forex",nw_gold:"Zelts",news_src:"Virsraksti no TradingView ziņu partneriem. Mēs tos nerakstām un nerediģējam.",
 _name:"Latviešu",_tv:"en",
 title:"Krito Edga News – tiešraides grafiki, signāli un tirgus rīki",
 meta:"Pieci grafiki tiešraidē visu diennakti ar mūsu pašu TradingView indikatoriem, bezmaksas tirgus rīki (sesiju pulksteņi, ekonomiskais kalendārs, siltuma kartes) un godīga signālu uzskaite. Tikai izglītībai, nav finanšu padoms.",
@@ -91,7 +91,7 @@ c_open:"Atvērts",c_closed:"Slēgts",c_closes:"slēdzas pēc {t}",c_opens:"atver
 your_time:"Tavs laiks",metals:"Zelta un sudraba tiešraides",on:"ieslēgtas",off:"izslēgtas līdz pirmdienai",
 city_syd:"Sidneja",city_tok:"Tokija",city_lon:"Londona",city_ny:"Ņujorka"},
 
-ru:{nav_news:"Новости",news_h2:"Новости, которые двигают рынок",news_lead:"Свежие заголовки о криптовалютах, форексе и золоте, обновляются в реальном времени. Проверьте крупные события перед сделкой.",n_all:"Главное",n_crypto:"Крипто",n_fx:"Форекс",n_gold:"Золото",news_src:"Заголовки от новостных партнёров TradingView. Мы их не пишем и не редактируем.",
+ru:{nav_news:"Новости",news_h2:"Новости, которые двигают рынок",news_lead:"Свежие заголовки о криптовалютах, форексе и золоте, обновляются в реальном времени. Проверьте крупные события перед сделкой.",nw_all:"Главное",nw_crypto:"Крипто",nw_fx:"Форекс",nw_gold:"Золото",news_src:"Заголовки от новостных партнёров TradingView. Мы их не пишем и не редактируем.",
 _name:"Русский",_tv:"ru",
 title:"Krito Edga News – графики в прямом эфире, сигналы и рыночные инструменты",
 meta:"Пять графиков в эфире 24/7 с нашими собственными индикаторами TradingView, бесплатные инструменты (часы сессий, экономический календарь, тепловые карты) и честный учёт сигналов. Только в образовательных целях, не финансовая рекомендация.",
@@ -137,7 +137,7 @@ c_open:"Открыта",c_closed:"Закрыта",c_closes:"закроется �
 your_time:"Ваше время",metals:"Эфиры золота и серебра",on:"включены",off:"выключены до понедельника",
 city_syd:"Сидней",city_tok:"Токио",city_lon:"Лондон",city_ny:"Нью-Йорк"},
 
-de:{nav_news:"News",news_h2:"Nachrichten, die den Markt bewegen",news_lead:"Die neuesten Schlagzeilen zu Krypto, Forex und Gold, live aktualisiert. Prüfe die großen Ereignisse, bevor du tradest.",n_all:"Top-Meldungen",n_crypto:"Krypto",n_fx:"Forex",n_gold:"Gold",news_src:"Schlagzeilen von News-Partnern von TradingView. Wir schreiben oder bearbeiten sie nicht.",
+de:{nav_news:"News",news_h2:"Nachrichten, die den Markt bewegen",news_lead:"Die neuesten Schlagzeilen zu Krypto, Forex und Gold, live aktualisiert. Prüfe die großen Ereignisse, bevor du tradest.",nw_all:"Top-Meldungen",nw_crypto:"Krypto",nw_fx:"Forex",nw_gold:"Gold",news_src:"Schlagzeilen von News-Partnern von TradingView. Wir schreiben oder bearbeiten sie nicht.",
 _name:"Deutsch",_tv:"de_DE",
 title:"Krito Edga News – Live-Charts, Signale und Markttools",
 meta:"Fünf Live-Charts rund um die Uhr mit unseren eigenen TradingView-Indikatoren, kostenlose Markttools (Session-Uhren, Wirtschaftskalender, Heatmaps) und ehrliche Signalauswertung. Nur zu Bildungszwecken, keine Finanzberatung.",
@@ -183,7 +183,7 @@ c_open:"Geöffnet",c_closed:"Geschlossen",c_closes:"schließt in {t}",c_opens:"�
 your_time:"Deine Zeit",metals:"Gold- & Silber-Livestreams",on:"an",off:"aus bis Montag",
 city_syd:"Sydney",city_tok:"Tokio",city_lon:"London",city_ny:"New York"},
 
-es:{nav_news:"Noticias",news_h2:"Noticias que mueven el mercado",news_lead:"Los últimos titulares sobre cripto, forex y oro, actualizados en vivo. Revisa los grandes eventos antes de operar.",n_all:"Destacadas",n_crypto:"Cripto",n_fx:"Forex",n_gold:"Oro",news_src:"Titulares de los socios de noticias de TradingView. No los escribimos ni editamos.",
+es:{nav_news:"Noticias",news_h2:"Noticias que mueven el mercado",news_lead:"Los últimos titulares sobre cripto, forex y oro, actualizados en vivo. Revisa los grandes eventos antes de operar.",nw_all:"Destacadas",nw_crypto:"Cripto",nw_fx:"Forex",nw_gold:"Oro",news_src:"Titulares de los socios de noticias de TradingView. No los escribimos ni editamos.",
 _name:"Español",_tv:"es",
 title:"Krito Edga News – gráficos en vivo, señales y herramientas de mercado",
 meta:"Cinco gráficos en vivo 24/7 con nuestros propios indicadores de TradingView, herramientas de mercado gratuitas (relojes de sesiones, calendario económico, mapas de calor) y un seguimiento honesto de las señales. Solo educativo, no es asesoramiento financiero.",
@@ -229,7 +229,7 @@ c_open:"Abierta",c_closed:"Cerrada",c_closes:"cierra en {t}",c_opens:"abre en {t
 your_time:"Tu hora",metals:"Directos de oro y plata",on:"activos",off:"apagados hasta el lunes",
 city_syd:"Sídney",city_tok:"Tokio",city_lon:"Londres",city_ny:"Nueva York"},
 
-zh:{nav_news:"新闻",news_h2:"影响市场的新闻",news_lead:"加密货币、外汇和黄金的最新头条，实时更新。交易前先了解重大事件。",n_all:"头条",n_crypto:"加密货币",n_fx:"外汇",n_gold:"黄金",news_src:"头条来自 TradingView 新闻合作方，我们不撰写也不编辑。",
+zh:{nav_news:"新闻",news_h2:"影响市场的新闻",news_lead:"加密货币、外汇和黄金的最新头条，实时更新。交易前先了解重大事件。",nw_all:"头条",nw_crypto:"加密货币",nw_fx:"外汇",nw_gold:"黄金",news_src:"头条来自 TradingView 新闻合作方，我们不撰写也不编辑。",
 _name:"中文",_tv:"zh_CN",
 title:"Krito Edga News – 实时图表、交易信号与市场工具",
 meta:"五个 24/7 实时图表，配有我们自研的 TradingView 指标；免费市场工具（交易时段时钟、经济日历、热力图）以及诚实的信号记录。仅供学习，不构成投资建议。",
